@@ -188,6 +188,8 @@ ExifTool is MetaTaken's primary metadata engine. Third-party components and requ
 
 MetaTaken™ is developed and published by **Tezshouse TeXne**.
 
+[Support development](https://ko-fi.com/tezshousetexne) with an optional tip on Ko-fi. MetaTaken is free to use.
+
 **MetaTaken:** https://metataken.com/  
 **Tezshouse TeXne:** https://tezshousetexne.com/  
 **GitHub:** https://github.com/Tezshouse-TeXne/MetaTaken
