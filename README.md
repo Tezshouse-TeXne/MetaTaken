@@ -20,12 +20,14 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Tezshouse-TeXne/MetaTaken/releases/tag/v0.4.0-rc2"><strong>View MetaTaken v0.4.0-rc2</strong></a>
+  <a href="https://github.com/Tezshouse-TeXne/MetaTaken/releases/tag/v0.4.0"><strong>View MetaTaken v0.4.0</strong></a>
   ·
-  <a href="https://github.com/Tezshouse-TeXne/MetaTaken/releases/download/v0.4.0-rc2/MetaTaken-v0.4.0-rc2-portable.zip"><strong>Download Windows portable ZIP</strong></a>
+  <a href="https://github.com/Tezshouse-TeXne/MetaTaken/releases/download/v0.4.0/MetaTaken-v0.4.0-portable.zip"><strong>Download Windows portable ZIP</strong></a>
   ·
   <a href="https://metataken.com/"><strong>metataken.com</strong></a>
 </p>
+
+<p align="center">Agreement on first use · <a href="https://github.com/Tezshouse-TeXne/MetaTaken/releases/download/v0.4.0/LICENSE.txt">Licence agreement</a> · <a href="https://github.com/Tezshouse-TeXne/MetaTaken/releases/download/v0.4.0/PRIVACY.txt">Privacy Notice</a> · <a href="https://github.com/Tezshouse-TeXne/MetaTaken/releases/download/v0.4.0/SHA256SUMS.txt">SHA-256</a> · <a href="https://github.com/Tezshouse-TeXne/MetaTaken/releases/download/v0.4.0/MetaTaken-v0.4.0-reader-source.zip">Free reader source</a></p>
 
 ---
 
@@ -139,7 +141,7 @@ MetaTaken is deliberately local-first:
 - no account is required
 - no cloud image-processing path
 - no application telemetry
-- local preferences only
+- local preferences and a per-user agreement record
 - ExifTool is bundled locally
 
 ## Metadata is not the same as a watermark
@@ -156,21 +158,21 @@ MetaTaken does **not** attempt to remove SynthID. Unless a sufficiently reliable
 
 That status is not evidence that SynthID is absent.
 
-## Current release — v0.4.0-rc2
+## Current release — v0.4.0
 
-MetaTaken v0.4.0-rc2 is the first Tauri-based release candidate in the current release line.
+[Windows x64 portable ZIP](https://github.com/Tezshouse-TeXne/MetaTaken/releases/download/v0.4.0/MetaTaken-v0.4.0-portable.zip) · [Release notes and limitations](https://github.com/Tezshouse-TeXne/MetaTaken/releases/tag/v0.4.0) · [SHA-256 checksums](https://github.com/Tezshouse-TeXne/MetaTaken/releases/download/v0.4.0/SHA256SUMS.txt)
 
-The accepted Windows portable candidate passed retained regression testing, exact-package auditing and native corpus acceptance before publication. This is a release candidate, not a final stable release.
+MetaTaken is proprietary freeware for personal and commercial use. Read the [licence agreement](https://github.com/Tezshouse-TeXne/MetaTaken/releases/download/v0.4.0/LICENSE.txt) and the separate [Privacy Notice](https://github.com/Tezshouse-TeXne/MetaTaken/releases/download/v0.4.0/PRIVACY.txt). Choose Agree on first use to run the app. Downloading or extracting the ZIP does not mean you agree. MetaTaken saves the agreement version and a fingerprint of the text in your Windows profile, using your account’s registry if the file cannot be saved. Decline or close the agreement to exit.
 
-The portable build requires no installer: extract the ZIP and run `MetaTaken.exe`.
+Download MetaTaken only from <a href="https://metataken.com/">metataken.com</a> or the <a href="https://github.com/Tezshouse-TeXne/MetaTaken/releases/tag/v0.4.0">official GitHub release</a>. Compare the ZIP’s SHA-256 with the <a href="https://github.com/Tezshouse-TeXne/MetaTaken/releases/download/v0.4.0/SHA256SUMS.txt">published checksum</a> to confirm it matches our official release.
 
-**Release page:**  
-https://github.com/Tezshouse-TeXne/MetaTaken/releases/tag/v0.4.0-rc2
+**Windows ZIP SHA-256**
 
-**Direct download:**  
-https://github.com/Tezshouse-TeXne/MetaTaken/releases/download/v0.4.0-rc2/MetaTaken-v0.4.0-rc2-portable.zip
+`70fba213bc33214d7e88ecf6a543b2d6acdb64bcb7271384a461a6c2ac897385`
 
-The release page is the public authority for current release notes, checksum information and known limitations.
+MetaTaken is unsigned. Windows may display a security warning. Keep Windows protections enabled. Use **Extract All** to a short new local folder, keep the files together and open **App/MetaTaken.exe**. Microsoft Edge WebView2 is required.
+
+The [matching reader source](https://github.com/Tezshouse-TeXne/MetaTaken/releases/download/v0.4.0/MetaTaken-v0.4.0-reader-source.zip) is free to download without accepting the app agreement. The same ZIP is in the Reader folder. See READER-GRANT.txt and the upstream notices inside it. GitHub’s automatic source archives contain this public repository.
 
 ## About this repository
 
